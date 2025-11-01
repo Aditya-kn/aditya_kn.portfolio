@@ -1,0 +1,5 @@
+remote_theme: pages-themes/time-machine@v0.2.0
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
+title: ADITYA K N
+description: Final-year B.Tech Electronics and Communication Engineering student with hands-on experience in FPGA design, embedded systems, and machine learning applications. Skilled in C, C++, Python, Verilog, and IoT with internship exposure at Bharat Electronics Limited. Passionate about solving real-world problems through innovative hardware-software integration and teamwork
