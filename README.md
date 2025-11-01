@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Aditya K N
+#  Namaste! I'm Aditya K N
 
 🎓 **B.Tech in Electronics and Communication Engineering**
 📍 REVA University | 2022 – 2026
